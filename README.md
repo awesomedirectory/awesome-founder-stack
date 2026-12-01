@@ -7,6 +7,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 ## Contents
 
 - [Market Intelligence & Exit Strategy](#market-intelligence--exit-strategy)
+- [Fundraising Tools](#fundraising-tools)
 - [Low-Code & Automation](#low-code--automation)
 - [Payments & Billing](#payments--billing)
 - [Contributing](#contributing)
@@ -25,6 +26,14 @@ This stack focuses on high-leverage tools for market research, niche operations,
 * [MicroAcquire](https://acquire.com) - The startup acquisition marketplace for buying and selling SaaS projects.
 * [Indie Hackers](https://www.indiehackers.com) - Community and knowledge base for profitable internet businesses.
 * [StackWho](https://stackwho.com) - See what tech stack any company runs (689,000+ tracked) — useful for competitive research and partnership targeting.
+
+## Fundraising Tools
+*Free calculators and templates for preparing a raise.*
+
+* [SAFE Calculator](https://www.angelbacked.co/tools/safe-calculator?ref=awesome-founder-stack) - See how post-money SAFEs, pre-money SAFEs and convertible notes convert at a priced round, and what founders keep.
+* [Cap Table Calculator](https://www.angelbacked.co/tools/cap-table-calculator?ref=awesome-founder-stack) - Model founder dilution across pre-seed, seed and Series A rounds.
+* [Pitch Deck Database](https://www.angelbacked.co/tools/pitch-deck-database?ref=awesome-founder-stack) - 1,500+ real startup pitch decks, filterable by round and industry.
+* [Investor Email Generator](https://www.angelbacked.co/tools/investor-email-generator?ref=awesome-founder-stack) - Cold email templates for reaching angels and VCs.
 
 ## Low-Code & Automation
 * [Supabase](https://supabase.com) - The open source Firebase alternative. Build backends fast.
