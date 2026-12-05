@@ -36,6 +36,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 * [Investor Email Generator](https://www.angelbacked.co/tools/investor-email-generator?ref=awesome-founder-stack) - Cold email templates for reaching angels and VCs.
 
 ## Low-Code & Automation
+* [AppWizzy](https://appwizzy.com/) - AI web app builder with dedicated development VMs, runtime templates, and Git-backed source editing.
 * [Supabase](https://supabase.com) - The open source Firebase alternative. Build backends fast.
 * [Zapier](https://zapier.com) - Automation that connects your apps and moves information between them.
 * [Make](https://www.make.com) - Advanced visual automation platform (formerly Integromat).
