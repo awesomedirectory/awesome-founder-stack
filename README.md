@@ -20,7 +20,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 * **[VCBacked.co](https://vcbacked.co)** - Track high-growth venture-backed startups to identify trends and potential acquirers.
 * **[LPBacked.com](https://lpbacked.com)** - Database of 19,000+ limited partners (family offices, pensions, endowments, fund of funds) with AUM and contacts. Start with the free [LP list](https://lpbacked.com/lp-list) or the [family office list](https://lpbacked.com/family-office-database).
 * **[FindLPs.com](https://www.findlps.com)** - Database of 25,850+ limited partners and family offices with verified direct contacts — find and reach investors for your raise.
-* [VCSift](https://vcsift.com) - Search 410,000+ angels, VCs, and family offices by stage, sector, and country, with 229,000+ verified investor emails — build the target list for your fundraise.
+* [VCSift](https://vcsift.com) - Search 200,000+ angels, VCs, and family offices by stage, sector, and country, every one with a verified email — build the target list for your fundraise.
 * **[AngelBacked.co](https://angelbacked.co)** - Discover angel-backed startups and emerging solo-capitalist networks.
 * [RequestProduct](https://requestproduct.com) - Feed of real product requests posted by buyers, browsable by category — useful for spotting unmet demand before building, and for putting your tool in front of people actively asking for it.
 * [MicroAcquire](https://acquire.com) - The startup acquisition marketplace for buying and selling SaaS projects.
