@@ -22,6 +22,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 * **[FindLPs.com](https://www.findlps.com)** - Database of 25,850+ limited partners and family offices with verified direct contacts — find and reach investors for your raise.
 * [VCSift](https://vcsift.com) - Search 200,000+ angels, VCs, and family offices by stage, sector, and country, every one with a verified email — build the target list for your fundraise.
 * **[AngelBacked.co](https://angelbacked.co)** - Discover angel-backed startups and emerging solo-capitalist networks.
+* [First Check Atlas](https://creditable.vc/first-check/lead-investors) - Search pre-seed and seed rounds by lead investor, company and year, with links to sources and pitch instructions.
 * [RequestProduct](https://requestproduct.com) - Feed of real product requests posted by buyers, browsable by category — useful for spotting unmet demand before building, and for putting your tool in front of people actively asking for it.
 * [MicroAcquire](https://acquire.com) - The startup acquisition marketplace for buying and selling SaaS projects.
 * [Indie Hackers](https://www.indiehackers.com) - Community and knowledge base for profitable internet businesses.
