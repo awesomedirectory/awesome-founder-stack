@@ -42,6 +42,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 * [PracticeWoven](https://practicewoven.com) - Vertical site builder for therapy and coaching practices: 150 hand-drawn templates, specialty SEO landing pages, state-board license verification badges, and HIPAA-aware forms with Good Faith Estimate and 988 crisis-line language built in. A useful reference for how much compliance a regulated-niche site builder has to carry.
 * [RunDemo](https://rundemos.com) - Describe your product, pick a voice, and get a narrated demo video in minutes, with no screen recording and no editing timeline.
 * [Carrd](https://carrd.co) - Simple, free, fully responsive one-page sites for pretty much anything.
+* [Cotton](https://www.heycotton.app) - Chrome extension that works in your own signed-in Chrome and does tasks on your sites, like filling forms or collecting data into a sheet, while you still press the buttons that send, post, pay or delete.
 
 ## Payments & Billing
 * [Stripe Atlas](https://stripe.com/atlas) - The easiest way to incorporate a company and start a business.
