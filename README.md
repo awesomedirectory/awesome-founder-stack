@@ -13,6 +13,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 - [Contributing](#contributing)
 
 ---
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Market Intelligence & Exit Strategy
 *Tools to validate ideas, track competitors, and understand the funding landscape.*
