@@ -18,6 +18,7 @@ This stack focuses on high-leverage tools for market research, niche operations,
 *Tools to validate ideas, track competitors, and understand the funding landscape.*
 
 * **[VCBacked.co](https://vcbacked.co)** - Track high-growth venture-backed startups to identify trends and potential acquirers.
+* **[WhiteLabelSaaS](https://whitelabelsaas.io)** - Curated B2B directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and a free reseller margin calculator.
 * **[LPBacked.com](https://lpbacked.com)** - Database of 19,000+ limited partners (family offices, pensions, endowments, fund of funds) with AUM and contacts. Start with the free [LP list](https://lpbacked.com/lp-list) or the [family office list](https://lpbacked.com/family-office-database).
 * **[FindLPs.com](https://www.findlps.com)** - Database of 25,850+ limited partners and family offices with verified direct contacts — find and reach investors for your raise.
 * [VCSift](https://vcsift.com) - Search 200,000+ angels, VCs, and family offices by stage, sector, and country, every one with a verified email — build the target list for your fundraise.
